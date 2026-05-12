@@ -135,6 +135,12 @@ Após a execução, o projeto cria a pasta `output` com os seguintes arquivos:
 | grafico_comparativo_N.png | Gráfico comparativo do subsistema Norte |
 | grafico_delta_anual.png | Gráfico de delta anual da carga média |
 
+### Observação sobre os gráficos
+
+O arquivo `grafico_delta_anual.png` é o gráfico que atende diretamente ao requisito de delta anual entre os anos analisados. Ele compara, para cada estação e subsistema, a variação da carga global média entre `2022 vs 2021` e `2023 vs 2022`.
+
+Os arquivos `grafico_comparativo_SECO.png`, `grafico_comparativo_S.png`, `grafico_comparativo_NE.png` e `grafico_comparativo_N.png` são gráficos complementares. Eles mostram os valores médios absolutos da carga global por estação e ano em cada subsistema, servindo como apoio visual para interpretar os deltas.
+
 O arquivo `log.txt` é gerado na raiz do projeto e registra as chamadas da API, status code, quantidade de registros retornados e etapas principais da execução.
 
 ## Interpretação dos resultados
@@ -200,8 +206,8 @@ A análise gera:
 - identificação do maior consumo médio;
 - identificação do menor consumo médio;
 - crescimento anual em MWmed e percentual;
-- gráficos comparativos por subsistema;
-- gráfico de delta anual.
+- gráfico principal de delta anual entre os anos analisados;
+- gráficos complementares com os valores médios absolutos por subsistema.
 
 ## Observação 
 

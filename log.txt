@@ -1,0 +1,314 @@
+2026-05-12 14:23:18,724 - INFO - Iniciando análise de carga verificada.
+2026-05-12 14:23:18,725 - INFO - Período analisado: 2021-01-01 até 2023-12-31
+2026-05-12 14:23:18,725 - INFO - Subsistemas analisados: SECO, S, NE, N
+2026-05-12 14:23:18,725 - INFO - ============================================================
+2026-05-12 14:23:18,725 - INFO - Buscando dados do subsistema SECO (Sudeste/Centro-Oeste)
+2026-05-12 14:23:18,729 - INFO - Buscando SECO: 2021-01-01 até 2021-03-31
+2026-05-12 14:23:18,729 - INFO - Iniciando chamada da API: cod_areacarga=SECO, dat_inicio=2021-01-01, dat_fim=2021-03-31
+2026-05-12 14:23:22,070 - INFO - URL chamada: https://apicarga.ons.org.br/prd/cargaverificada?dat_inicio=2021-01-01&dat_fim=2021-03-31&cod_areacarga=SECO
+2026-05-12 14:23:22,070 - INFO - Status code da API: 200
+2026-05-12 14:23:22,092 - INFO - Registros retornados pela API: 4320
+2026-05-12 14:23:22,108 - INFO - Dados convertidos para DataFrame tratado.
+2026-05-12 14:23:22,109 - INFO - Buscando SECO: 2021-04-01 até 2021-06-30
+2026-05-12 14:23:22,109 - INFO - Iniciando chamada da API: cod_areacarga=SECO, dat_inicio=2021-04-01, dat_fim=2021-06-30
+2026-05-12 14:23:23,822 - INFO - URL chamada: https://apicarga.ons.org.br/prd/cargaverificada?dat_inicio=2021-04-01&dat_fim=2021-06-30&cod_areacarga=SECO
+2026-05-12 14:23:23,822 - INFO - Status code da API: 200
+2026-05-12 14:23:23,844 - INFO - Registros retornados pela API: 4368
+2026-05-12 14:23:23,858 - INFO - Dados convertidos para DataFrame tratado.
+2026-05-12 14:23:23,860 - INFO - Buscando SECO: 2021-07-01 até 2021-09-30
+2026-05-12 14:23:23,860 - INFO - Iniciando chamada da API: cod_areacarga=SECO, dat_inicio=2021-07-01, dat_fim=2021-09-30
+2026-05-12 14:23:25,770 - INFO - URL chamada: https://apicarga.ons.org.br/prd/cargaverificada?dat_inicio=2021-07-01&dat_fim=2021-09-30&cod_areacarga=SECO
+2026-05-12 14:23:25,770 - INFO - Status code da API: 200
+2026-05-12 14:23:25,792 - INFO - Registros retornados pela API: 4416
+2026-05-12 14:23:25,806 - INFO - Dados convertidos para DataFrame tratado.
+2026-05-12 14:23:25,808 - INFO - Buscando SECO: 2021-10-01 até 2021-12-31
+2026-05-12 14:23:25,808 - INFO - Iniciando chamada da API: cod_areacarga=SECO, dat_inicio=2021-10-01, dat_fim=2021-12-31
+2026-05-12 14:23:27,862 - INFO - URL chamada: https://apicarga.ons.org.br/prd/cargaverificada?dat_inicio=2021-10-01&dat_fim=2021-12-31&cod_areacarga=SECO
+2026-05-12 14:23:27,862 - INFO - Status code da API: 200
+2026-05-12 14:23:27,883 - INFO - Registros retornados pela API: 4416
+2026-05-12 14:23:27,892 - INFO - Dados convertidos para DataFrame tratado.
+2026-05-12 14:23:27,896 - INFO - Buscando SECO: 2022-01-01 até 2022-03-31
+2026-05-12 14:23:27,896 - INFO - Iniciando chamada da API: cod_areacarga=SECO, dat_inicio=2022-01-01, dat_fim=2022-03-31
+2026-05-12 14:23:29,731 - INFO - URL chamada: https://apicarga.ons.org.br/prd/cargaverificada?dat_inicio=2022-01-01&dat_fim=2022-03-31&cod_areacarga=SECO
+2026-05-12 14:23:29,731 - INFO - Status code da API: 200
+2026-05-12 14:23:29,753 - INFO - Registros retornados pela API: 4320
+2026-05-12 14:23:29,756 - INFO - Dados convertidos para DataFrame tratado.
+2026-05-12 14:23:29,766 - INFO - Buscando SECO: 2022-04-01 até 2022-06-30
+2026-05-12 14:23:29,766 - INFO - Iniciando chamada da API: cod_areacarga=SECO, dat_inicio=2022-04-01, dat_fim=2022-06-30
+2026-05-12 14:23:31,636 - INFO - URL chamada: https://apicarga.ons.org.br/prd/cargaverificada?dat_inicio=2022-04-01&dat_fim=2022-06-30&cod_areacarga=SECO
+2026-05-12 14:23:31,636 - INFO - Status code da API: 200
+2026-05-12 14:23:31,664 - INFO - Registros retornados pela API: 4368
+2026-05-12 14:23:31,670 - INFO - Dados convertidos para DataFrame tratado.
+2026-05-12 14:23:31,677 - INFO - Buscando SECO: 2022-07-01 até 2022-09-30
+2026-05-12 14:23:31,677 - INFO - Iniciando chamada da API: cod_areacarga=SECO, dat_inicio=2022-07-01, dat_fim=2022-09-30
+2026-05-12 14:23:33,930 - INFO - URL chamada: https://apicarga.ons.org.br/prd/cargaverificada?dat_inicio=2022-07-01&dat_fim=2022-09-30&cod_areacarga=SECO
+2026-05-12 14:23:33,930 - INFO - Status code da API: 200
+2026-05-12 14:23:33,954 - INFO - Registros retornados pela API: 4416
+2026-05-12 14:23:33,960 - INFO - Dados convertidos para DataFrame tratado.
+2026-05-12 14:23:33,967 - INFO - Buscando SECO: 2022-10-01 até 2022-12-31
+2026-05-12 14:23:33,968 - INFO - Iniciando chamada da API: cod_areacarga=SECO, dat_inicio=2022-10-01, dat_fim=2022-12-31
+2026-05-12 14:23:37,845 - INFO - URL chamada: https://apicarga.ons.org.br/prd/cargaverificada?dat_inicio=2022-10-01&dat_fim=2022-12-31&cod_areacarga=SECO
+2026-05-12 14:23:37,846 - INFO - Status code da API: 200
+2026-05-12 14:23:37,861 - INFO - Registros retornados pela API: 4416
+2026-05-12 14:23:37,879 - INFO - Dados convertidos para DataFrame tratado.
+2026-05-12 14:23:37,881 - INFO - Buscando SECO: 2023-01-01 até 2023-03-31
+2026-05-12 14:23:37,881 - INFO - Iniciando chamada da API: cod_areacarga=SECO, dat_inicio=2023-01-01, dat_fim=2023-03-31
+2026-05-12 14:23:40,342 - INFO - URL chamada: https://apicarga.ons.org.br/prd/cargaverificada?dat_inicio=2023-01-01&dat_fim=2023-03-31&cod_areacarga=SECO
+2026-05-12 14:23:40,342 - INFO - Status code da API: 200
+2026-05-12 14:23:40,378 - INFO - Registros retornados pela API: 4320
+2026-05-12 14:23:40,403 - INFO - Dados convertidos para DataFrame tratado.
+2026-05-12 14:23:40,408 - INFO - Buscando SECO: 2023-04-01 até 2023-06-30
+2026-05-12 14:23:40,408 - INFO - Iniciando chamada da API: cod_areacarga=SECO, dat_inicio=2023-04-01, dat_fim=2023-06-30
+2026-05-12 14:23:42,798 - INFO - URL chamada: https://apicarga.ons.org.br/prd/cargaverificada?dat_inicio=2023-04-01&dat_fim=2023-06-30&cod_areacarga=SECO
+2026-05-12 14:23:42,798 - INFO - Status code da API: 200
+2026-05-12 14:23:42,821 - INFO - Registros retornados pela API: 4368
+2026-05-12 14:23:42,828 - INFO - Dados convertidos para DataFrame tratado.
+2026-05-12 14:23:42,833 - INFO - Buscando SECO: 2023-07-01 até 2023-09-30
+2026-05-12 14:23:42,833 - INFO - Iniciando chamada da API: cod_areacarga=SECO, dat_inicio=2023-07-01, dat_fim=2023-09-30
+2026-05-12 14:23:44,997 - INFO - URL chamada: https://apicarga.ons.org.br/prd/cargaverificada?dat_inicio=2023-07-01&dat_fim=2023-09-30&cod_areacarga=SECO
+2026-05-12 14:23:45,001 - INFO - Status code da API: 200
+2026-05-12 14:23:45,022 - INFO - Registros retornados pela API: 4416
+2026-05-12 14:23:45,022 - INFO - Dados convertidos para DataFrame tratado.
+2026-05-12 14:23:45,035 - INFO - Buscando SECO: 2023-10-01 até 2023-12-31
+2026-05-12 14:23:45,036 - INFO - Iniciando chamada da API: cod_areacarga=SECO, dat_inicio=2023-10-01, dat_fim=2023-12-31
+2026-05-12 14:23:47,423 - INFO - URL chamada: https://apicarga.ons.org.br/prd/cargaverificada?dat_inicio=2023-10-01&dat_fim=2023-12-31&cod_areacarga=SECO
+2026-05-12 14:23:47,423 - INFO - Status code da API: 200
+2026-05-12 14:23:47,443 - INFO - Registros retornados pela API: 4416
+2026-05-12 14:23:47,462 - INFO - Dados convertidos para DataFrame tratado.
+2026-05-12 14:23:47,469 - INFO - ============================================================
+2026-05-12 14:23:47,470 - INFO - Buscando dados do subsistema S (Sul)
+2026-05-12 14:23:47,472 - INFO - Buscando S: 2021-01-01 até 2021-03-31
+2026-05-12 14:23:47,472 - INFO - Iniciando chamada da API: cod_areacarga=S, dat_inicio=2021-01-01, dat_fim=2021-03-31
+2026-05-12 14:23:49,303 - INFO - URL chamada: https://apicarga.ons.org.br/prd/cargaverificada?dat_inicio=2021-01-01&dat_fim=2021-03-31&cod_areacarga=S
+2026-05-12 14:23:49,303 - INFO - Status code da API: 200
+2026-05-12 14:23:49,323 - INFO - Registros retornados pela API: 4320
+2026-05-12 14:23:49,327 - INFO - Dados convertidos para DataFrame tratado.
+2026-05-12 14:23:49,335 - INFO - Buscando S: 2021-04-01 até 2021-06-30
+2026-05-12 14:23:49,335 - INFO - Iniciando chamada da API: cod_areacarga=S, dat_inicio=2021-04-01, dat_fim=2021-06-30
+2026-05-12 14:23:51,907 - INFO - URL chamada: https://apicarga.ons.org.br/prd/cargaverificada?dat_inicio=2021-04-01&dat_fim=2021-06-30&cod_areacarga=S
+2026-05-12 14:23:51,907 - INFO - Status code da API: 200
+2026-05-12 14:23:51,932 - INFO - Registros retornados pela API: 4368
+2026-05-12 14:23:51,944 - INFO - Dados convertidos para DataFrame tratado.
+2026-05-12 14:23:51,944 - INFO - Buscando S: 2021-07-01 até 2021-09-30
+2026-05-12 14:23:51,944 - INFO - Iniciando chamada da API: cod_areacarga=S, dat_inicio=2021-07-01, dat_fim=2021-09-30
+2026-05-12 14:23:55,087 - INFO - URL chamada: https://apicarga.ons.org.br/prd/cargaverificada?dat_inicio=2021-07-01&dat_fim=2021-09-30&cod_areacarga=S
+2026-05-12 14:23:55,087 - INFO - Status code da API: 200
+2026-05-12 14:23:55,108 - INFO - Registros retornados pela API: 4416
+2026-05-12 14:23:55,120 - INFO - Dados convertidos para DataFrame tratado.
+2026-05-12 14:23:55,122 - INFO - Buscando S: 2021-10-01 até 2021-12-31
+2026-05-12 14:23:55,122 - INFO - Iniciando chamada da API: cod_areacarga=S, dat_inicio=2021-10-01, dat_fim=2021-12-31
+2026-05-12 14:23:56,770 - INFO - URL chamada: https://apicarga.ons.org.br/prd/cargaverificada?dat_inicio=2021-10-01&dat_fim=2021-12-31&cod_areacarga=S
+2026-05-12 14:23:56,770 - INFO - Status code da API: 200
+2026-05-12 14:23:56,792 - INFO - Registros retornados pela API: 4416
+2026-05-12 14:23:56,806 - INFO - Dados convertidos para DataFrame tratado.
+2026-05-12 14:23:56,808 - INFO - Buscando S: 2022-01-01 até 2022-03-31
+2026-05-12 14:23:56,808 - INFO - Iniciando chamada da API: cod_areacarga=S, dat_inicio=2022-01-01, dat_fim=2022-03-31
+2026-05-12 14:23:58,987 - INFO - URL chamada: https://apicarga.ons.org.br/prd/cargaverificada?dat_inicio=2022-01-01&dat_fim=2022-03-31&cod_areacarga=S
+2026-05-12 14:23:58,987 - INFO - Status code da API: 200
+2026-05-12 14:23:59,010 - INFO - Registros retornados pela API: 4320
+2026-05-12 14:23:59,021 - INFO - Dados convertidos para DataFrame tratado.
+2026-05-12 14:23:59,023 - INFO - Buscando S: 2022-04-01 até 2022-06-30
+2026-05-12 14:23:59,023 - INFO - Iniciando chamada da API: cod_areacarga=S, dat_inicio=2022-04-01, dat_fim=2022-06-30
+2026-05-12 14:24:00,772 - INFO - URL chamada: https://apicarga.ons.org.br/prd/cargaverificada?dat_inicio=2022-04-01&dat_fim=2022-06-30&cod_areacarga=S
+2026-05-12 14:24:00,772 - INFO - Status code da API: 200
+2026-05-12 14:24:00,794 - INFO - Registros retornados pela API: 4368
+2026-05-12 14:24:00,808 - INFO - Dados convertidos para DataFrame tratado.
+2026-05-12 14:24:00,809 - INFO - Buscando S: 2022-07-01 até 2022-09-30
+2026-05-12 14:24:00,809 - INFO - Iniciando chamada da API: cod_areacarga=S, dat_inicio=2022-07-01, dat_fim=2022-09-30
+2026-05-12 14:24:04,455 - INFO - URL chamada: https://apicarga.ons.org.br/prd/cargaverificada?dat_inicio=2022-07-01&dat_fim=2022-09-30&cod_areacarga=S
+2026-05-12 14:24:04,455 - INFO - Status code da API: 200
+2026-05-12 14:24:04,477 - INFO - Registros retornados pela API: 4416
+2026-05-12 14:24:04,493 - INFO - Dados convertidos para DataFrame tratado.
+2026-05-12 14:24:04,496 - INFO - Buscando S: 2022-10-01 até 2022-12-31
+2026-05-12 14:24:04,496 - INFO - Iniciando chamada da API: cod_areacarga=S, dat_inicio=2022-10-01, dat_fim=2022-12-31
+2026-05-12 14:24:06,590 - INFO - URL chamada: https://apicarga.ons.org.br/prd/cargaverificada?dat_inicio=2022-10-01&dat_fim=2022-12-31&cod_areacarga=S
+2026-05-12 14:24:06,590 - INFO - Status code da API: 200
+2026-05-12 14:24:06,606 - INFO - Registros retornados pela API: 4416
+2026-05-12 14:24:06,623 - INFO - Dados convertidos para DataFrame tratado.
+2026-05-12 14:24:06,625 - INFO - Buscando S: 2023-01-01 até 2023-03-31
+2026-05-12 14:24:06,625 - INFO - Iniciando chamada da API: cod_areacarga=S, dat_inicio=2023-01-01, dat_fim=2023-03-31
+2026-05-12 14:24:09,589 - INFO - URL chamada: https://apicarga.ons.org.br/prd/cargaverificada?dat_inicio=2023-01-01&dat_fim=2023-03-31&cod_areacarga=S
+2026-05-12 14:24:09,589 - INFO - Status code da API: 200
+2026-05-12 14:24:09,619 - INFO - Registros retornados pela API: 4320
+2026-05-12 14:24:09,631 - INFO - Dados convertidos para DataFrame tratado.
+2026-05-12 14:24:09,632 - INFO - Buscando S: 2023-04-01 até 2023-06-30
+2026-05-12 14:24:09,633 - INFO - Iniciando chamada da API: cod_areacarga=S, dat_inicio=2023-04-01, dat_fim=2023-06-30
+2026-05-12 14:24:11,502 - INFO - URL chamada: https://apicarga.ons.org.br/prd/cargaverificada?dat_inicio=2023-04-01&dat_fim=2023-06-30&cod_areacarga=S
+2026-05-12 14:24:11,502 - INFO - Status code da API: 200
+2026-05-12 14:24:11,524 - INFO - Registros retornados pela API: 4368
+2026-05-12 14:24:11,535 - INFO - Dados convertidos para DataFrame tratado.
+2026-05-12 14:24:11,537 - INFO - Buscando S: 2023-07-01 até 2023-09-30
+2026-05-12 14:24:11,537 - INFO - Iniciando chamada da API: cod_areacarga=S, dat_inicio=2023-07-01, dat_fim=2023-09-30
+2026-05-12 14:24:13,302 - INFO - URL chamada: https://apicarga.ons.org.br/prd/cargaverificada?dat_inicio=2023-07-01&dat_fim=2023-09-30&cod_areacarga=S
+2026-05-12 14:24:13,303 - INFO - Status code da API: 200
+2026-05-12 14:24:13,325 - INFO - Registros retornados pela API: 4416
+2026-05-12 14:24:13,327 - INFO - Dados convertidos para DataFrame tratado.
+2026-05-12 14:24:13,338 - INFO - Buscando S: 2023-10-01 até 2023-12-31
+2026-05-12 14:24:13,338 - INFO - Iniciando chamada da API: cod_areacarga=S, dat_inicio=2023-10-01, dat_fim=2023-12-31
+2026-05-12 14:24:15,156 - INFO - URL chamada: https://apicarga.ons.org.br/prd/cargaverificada?dat_inicio=2023-10-01&dat_fim=2023-12-31&cod_areacarga=S
+2026-05-12 14:24:15,156 - INFO - Status code da API: 200
+2026-05-12 14:24:15,177 - INFO - Registros retornados pela API: 4416
+2026-05-12 14:24:15,191 - INFO - Dados convertidos para DataFrame tratado.
+2026-05-12 14:24:15,198 - INFO - ============================================================
+2026-05-12 14:24:15,198 - INFO - Buscando dados do subsistema NE (Nordeste)
+2026-05-12 14:24:15,201 - INFO - Buscando NE: 2021-01-01 até 2021-03-31
+2026-05-12 14:24:15,201 - INFO - Iniciando chamada da API: cod_areacarga=NE, dat_inicio=2021-01-01, dat_fim=2021-03-31
+2026-05-12 14:24:18,188 - INFO - URL chamada: https://apicarga.ons.org.br/prd/cargaverificada?dat_inicio=2021-01-01&dat_fim=2021-03-31&cod_areacarga=NE
+2026-05-12 14:24:18,188 - INFO - Status code da API: 200
+2026-05-12 14:24:18,209 - INFO - Registros retornados pela API: 4320
+2026-05-12 14:24:18,221 - INFO - Dados convertidos para DataFrame tratado.
+2026-05-12 14:24:18,223 - INFO - Buscando NE: 2021-04-01 até 2021-06-30
+2026-05-12 14:24:18,224 - INFO - Iniciando chamada da API: cod_areacarga=NE, dat_inicio=2021-04-01, dat_fim=2021-06-30
+2026-05-12 14:24:21,879 - INFO - URL chamada: https://apicarga.ons.org.br/prd/cargaverificada?dat_inicio=2021-04-01&dat_fim=2021-06-30&cod_areacarga=NE
+2026-05-12 14:24:21,879 - INFO - Status code da API: 200
+2026-05-12 14:24:21,905 - INFO - Registros retornados pela API: 4368
+2026-05-12 14:24:21,913 - INFO - Dados convertidos para DataFrame tratado.
+2026-05-12 14:24:21,917 - INFO - Buscando NE: 2021-07-01 até 2021-09-30
+2026-05-12 14:24:21,918 - INFO - Iniciando chamada da API: cod_areacarga=NE, dat_inicio=2021-07-01, dat_fim=2021-09-30
+2026-05-12 14:24:24,404 - INFO - URL chamada: https://apicarga.ons.org.br/prd/cargaverificada?dat_inicio=2021-07-01&dat_fim=2021-09-30&cod_areacarga=NE
+2026-05-12 14:24:24,404 - INFO - Status code da API: 200
+2026-05-12 14:24:24,426 - INFO - Registros retornados pela API: 4416
+2026-05-12 14:24:24,437 - INFO - Dados convertidos para DataFrame tratado.
+2026-05-12 14:24:24,439 - INFO - Buscando NE: 2021-10-01 até 2021-12-31
+2026-05-12 14:24:24,439 - INFO - Iniciando chamada da API: cod_areacarga=NE, dat_inicio=2021-10-01, dat_fim=2021-12-31
+2026-05-12 14:24:26,790 - INFO - URL chamada: https://apicarga.ons.org.br/prd/cargaverificada?dat_inicio=2021-10-01&dat_fim=2021-12-31&cod_areacarga=NE
+2026-05-12 14:24:26,794 - INFO - Status code da API: 200
+2026-05-12 14:24:26,812 - INFO - Registros retornados pela API: 4416
+2026-05-12 14:24:26,826 - INFO - Dados convertidos para DataFrame tratado.
+2026-05-12 14:24:26,828 - INFO - Buscando NE: 2022-01-01 até 2022-03-31
+2026-05-12 14:24:26,828 - INFO - Iniciando chamada da API: cod_areacarga=NE, dat_inicio=2022-01-01, dat_fim=2022-03-31
+2026-05-12 14:24:28,958 - INFO - URL chamada: https://apicarga.ons.org.br/prd/cargaverificada?dat_inicio=2022-01-01&dat_fim=2022-03-31&cod_areacarga=NE
+2026-05-12 14:24:28,958 - INFO - Status code da API: 200
+2026-05-12 14:24:28,988 - INFO - Registros retornados pela API: 4320
+2026-05-12 14:24:28,997 - INFO - Dados convertidos para DataFrame tratado.
+2026-05-12 14:24:29,000 - INFO - Buscando NE: 2022-04-01 até 2022-06-30
+2026-05-12 14:24:29,000 - INFO - Iniciando chamada da API: cod_areacarga=NE, dat_inicio=2022-04-01, dat_fim=2022-06-30
+2026-05-12 14:24:31,469 - INFO - URL chamada: https://apicarga.ons.org.br/prd/cargaverificada?dat_inicio=2022-04-01&dat_fim=2022-06-30&cod_areacarga=NE
+2026-05-12 14:24:31,469 - INFO - Status code da API: 200
+2026-05-12 14:24:31,494 - INFO - Registros retornados pela API: 4368
+2026-05-12 14:24:31,507 - INFO - Dados convertidos para DataFrame tratado.
+2026-05-12 14:24:31,509 - INFO - Buscando NE: 2022-07-01 até 2022-09-30
+2026-05-12 14:24:31,509 - INFO - Iniciando chamada da API: cod_areacarga=NE, dat_inicio=2022-07-01, dat_fim=2022-09-30
+2026-05-12 14:24:33,887 - INFO - URL chamada: https://apicarga.ons.org.br/prd/cargaverificada?dat_inicio=2022-07-01&dat_fim=2022-09-30&cod_areacarga=NE
+2026-05-12 14:24:33,887 - INFO - Status code da API: 200
+2026-05-12 14:24:33,912 - INFO - Registros retornados pela API: 4416
+2026-05-12 14:24:33,924 - INFO - Dados convertidos para DataFrame tratado.
+2026-05-12 14:24:33,926 - INFO - Buscando NE: 2022-10-01 até 2022-12-31
+2026-05-12 14:24:33,926 - INFO - Iniciando chamada da API: cod_areacarga=NE, dat_inicio=2022-10-01, dat_fim=2022-12-31
+2026-05-12 14:24:36,737 - INFO - URL chamada: https://apicarga.ons.org.br/prd/cargaverificada?dat_inicio=2022-10-01&dat_fim=2022-12-31&cod_areacarga=NE
+2026-05-12 14:24:36,737 - INFO - Status code da API: 200
+2026-05-12 14:24:36,759 - INFO - Registros retornados pela API: 4416
+2026-05-12 14:24:36,774 - INFO - Dados convertidos para DataFrame tratado.
+2026-05-12 14:24:36,776 - INFO - Buscando NE: 2023-01-01 até 2023-03-31
+2026-05-12 14:24:36,776 - INFO - Iniciando chamada da API: cod_areacarga=NE, dat_inicio=2023-01-01, dat_fim=2023-03-31
+2026-05-12 14:24:39,417 - INFO - URL chamada: https://apicarga.ons.org.br/prd/cargaverificada?dat_inicio=2023-01-01&dat_fim=2023-03-31&cod_areacarga=NE
+2026-05-12 14:24:39,417 - INFO - Status code da API: 200
+2026-05-12 14:24:39,440 - INFO - Registros retornados pela API: 4320
+2026-05-12 14:24:39,451 - INFO - Dados convertidos para DataFrame tratado.
+2026-05-12 14:24:39,452 - INFO - Buscando NE: 2023-04-01 até 2023-06-30
+2026-05-12 14:24:39,454 - INFO - Iniciando chamada da API: cod_areacarga=NE, dat_inicio=2023-04-01, dat_fim=2023-06-30
+2026-05-12 14:24:42,612 - INFO - URL chamada: https://apicarga.ons.org.br/prd/cargaverificada?dat_inicio=2023-04-01&dat_fim=2023-06-30&cod_areacarga=NE
+2026-05-12 14:24:42,612 - INFO - Status code da API: 200
+2026-05-12 14:24:42,633 - INFO - Registros retornados pela API: 4368
+2026-05-12 14:24:42,645 - INFO - Dados convertidos para DataFrame tratado.
+2026-05-12 14:24:42,647 - INFO - Buscando NE: 2023-07-01 até 2023-09-30
+2026-05-12 14:24:42,647 - INFO - Iniciando chamada da API: cod_areacarga=NE, dat_inicio=2023-07-01, dat_fim=2023-09-30
+2026-05-12 14:24:45,600 - INFO - URL chamada: https://apicarga.ons.org.br/prd/cargaverificada?dat_inicio=2023-07-01&dat_fim=2023-09-30&cod_areacarga=NE
+2026-05-12 14:24:45,601 - INFO - Status code da API: 200
+2026-05-12 14:24:45,623 - INFO - Registros retornados pela API: 4416
+2026-05-12 14:24:45,635 - INFO - Dados convertidos para DataFrame tratado.
+2026-05-12 14:24:45,637 - INFO - Buscando NE: 2023-10-01 até 2023-12-31
+2026-05-12 14:24:45,637 - INFO - Iniciando chamada da API: cod_areacarga=NE, dat_inicio=2023-10-01, dat_fim=2023-12-31
+2026-05-12 14:24:49,843 - INFO - URL chamada: https://apicarga.ons.org.br/prd/cargaverificada?dat_inicio=2023-10-01&dat_fim=2023-12-31&cod_areacarga=NE
+2026-05-12 14:24:49,844 - INFO - Status code da API: 200
+2026-05-12 14:24:49,865 - INFO - Registros retornados pela API: 4416
+2026-05-12 14:24:49,877 - INFO - Dados convertidos para DataFrame tratado.
+2026-05-12 14:24:49,885 - INFO - ============================================================
+2026-05-12 14:24:49,886 - INFO - Buscando dados do subsistema N (Norte)
+2026-05-12 14:24:49,888 - INFO - Buscando N: 2021-01-01 até 2021-03-31
+2026-05-12 14:24:49,889 - INFO - Iniciando chamada da API: cod_areacarga=N, dat_inicio=2021-01-01, dat_fim=2021-03-31
+2026-05-12 14:24:52,632 - INFO - URL chamada: https://apicarga.ons.org.br/prd/cargaverificada?dat_inicio=2021-01-01&dat_fim=2021-03-31&cod_areacarga=N
+2026-05-12 14:24:52,632 - INFO - Status code da API: 200
+2026-05-12 14:24:52,655 - INFO - Registros retornados pela API: 4320
+2026-05-12 14:24:52,666 - INFO - Dados convertidos para DataFrame tratado.
+2026-05-12 14:24:52,667 - INFO - Buscando N: 2021-04-01 até 2021-06-30
+2026-05-12 14:24:52,667 - INFO - Iniciando chamada da API: cod_areacarga=N, dat_inicio=2021-04-01, dat_fim=2021-06-30
+2026-05-12 14:24:55,415 - INFO - URL chamada: https://apicarga.ons.org.br/prd/cargaverificada?dat_inicio=2021-04-01&dat_fim=2021-06-30&cod_areacarga=N
+2026-05-12 14:24:55,416 - INFO - Status code da API: 200
+2026-05-12 14:24:55,438 - INFO - Registros retornados pela API: 4368
+2026-05-12 14:24:55,450 - INFO - Dados convertidos para DataFrame tratado.
+2026-05-12 14:24:55,452 - INFO - Buscando N: 2021-07-01 até 2021-09-30
+2026-05-12 14:24:55,453 - INFO - Iniciando chamada da API: cod_areacarga=N, dat_inicio=2021-07-01, dat_fim=2021-09-30
+2026-05-12 14:24:58,088 - INFO - URL chamada: https://apicarga.ons.org.br/prd/cargaverificada?dat_inicio=2021-07-01&dat_fim=2021-09-30&cod_areacarga=N
+2026-05-12 14:24:58,088 - INFO - Status code da API: 200
+2026-05-12 14:24:58,110 - INFO - Registros retornados pela API: 4416
+2026-05-12 14:24:58,122 - INFO - Dados convertidos para DataFrame tratado.
+2026-05-12 14:24:58,124 - INFO - Buscando N: 2021-10-01 até 2021-12-31
+2026-05-12 14:24:58,124 - INFO - Iniciando chamada da API: cod_areacarga=N, dat_inicio=2021-10-01, dat_fim=2021-12-31
+2026-05-12 14:25:01,076 - INFO - URL chamada: https://apicarga.ons.org.br/prd/cargaverificada?dat_inicio=2021-10-01&dat_fim=2021-12-31&cod_areacarga=N
+2026-05-12 14:25:01,076 - INFO - Status code da API: 200
+2026-05-12 14:25:01,104 - INFO - Registros retornados pela API: 4416
+2026-05-12 14:25:01,117 - INFO - Dados convertidos para DataFrame tratado.
+2026-05-12 14:25:01,119 - INFO - Buscando N: 2022-01-01 até 2022-03-31
+2026-05-12 14:25:01,119 - INFO - Iniciando chamada da API: cod_areacarga=N, dat_inicio=2022-01-01, dat_fim=2022-03-31
+2026-05-12 14:25:02,801 - INFO - URL chamada: https://apicarga.ons.org.br/prd/cargaverificada?dat_inicio=2022-01-01&dat_fim=2022-03-31&cod_areacarga=N
+2026-05-12 14:25:02,801 - INFO - Status code da API: 200
+2026-05-12 14:25:02,821 - INFO - Registros retornados pela API: 4320
+2026-05-12 14:25:02,832 - INFO - Dados convertidos para DataFrame tratado.
+2026-05-12 14:25:02,834 - INFO - Buscando N: 2022-04-01 até 2022-06-30
+2026-05-12 14:25:02,834 - INFO - Iniciando chamada da API: cod_areacarga=N, dat_inicio=2022-04-01, dat_fim=2022-06-30
+2026-05-12 14:25:04,949 - INFO - URL chamada: https://apicarga.ons.org.br/prd/cargaverificada?dat_inicio=2022-04-01&dat_fim=2022-06-30&cod_areacarga=N
+2026-05-12 14:25:04,949 - INFO - Status code da API: 200
+2026-05-12 14:25:04,970 - INFO - Registros retornados pela API: 4368
+2026-05-12 14:25:04,982 - INFO - Dados convertidos para DataFrame tratado.
+2026-05-12 14:25:04,983 - INFO - Buscando N: 2022-07-01 até 2022-09-30
+2026-05-12 14:25:04,983 - INFO - Iniciando chamada da API: cod_areacarga=N, dat_inicio=2022-07-01, dat_fim=2022-09-30
+2026-05-12 14:25:06,814 - INFO - URL chamada: https://apicarga.ons.org.br/prd/cargaverificada?dat_inicio=2022-07-01&dat_fim=2022-09-30&cod_areacarga=N
+2026-05-12 14:25:06,814 - INFO - Status code da API: 200
+2026-05-12 14:25:06,836 - INFO - Registros retornados pela API: 4416
+2026-05-12 14:25:06,848 - INFO - Dados convertidos para DataFrame tratado.
+2026-05-12 14:25:06,850 - INFO - Buscando N: 2022-10-01 até 2022-12-31
+2026-05-12 14:25:06,850 - INFO - Iniciando chamada da API: cod_areacarga=N, dat_inicio=2022-10-01, dat_fim=2022-12-31
+2026-05-12 14:25:08,808 - INFO - URL chamada: https://apicarga.ons.org.br/prd/cargaverificada?dat_inicio=2022-10-01&dat_fim=2022-12-31&cod_areacarga=N
+2026-05-12 14:25:08,808 - INFO - Status code da API: 200
+2026-05-12 14:25:08,830 - INFO - Registros retornados pela API: 4416
+2026-05-12 14:25:08,841 - INFO - Dados convertidos para DataFrame tratado.
+2026-05-12 14:25:08,844 - INFO - Buscando N: 2023-01-01 até 2023-03-31
+2026-05-12 14:25:08,844 - INFO - Iniciando chamada da API: cod_areacarga=N, dat_inicio=2023-01-01, dat_fim=2023-03-31
+2026-05-12 14:25:10,760 - INFO - URL chamada: https://apicarga.ons.org.br/prd/cargaverificada?dat_inicio=2023-01-01&dat_fim=2023-03-31&cod_areacarga=N
+2026-05-12 14:25:10,761 - INFO - Status code da API: 200
+2026-05-12 14:25:10,782 - INFO - Registros retornados pela API: 4320
+2026-05-12 14:25:10,793 - INFO - Dados convertidos para DataFrame tratado.
+2026-05-12 14:25:10,795 - INFO - Buscando N: 2023-04-01 até 2023-06-30
+2026-05-12 14:25:10,795 - INFO - Iniciando chamada da API: cod_areacarga=N, dat_inicio=2023-04-01, dat_fim=2023-06-30
+2026-05-12 14:25:12,606 - INFO - URL chamada: https://apicarga.ons.org.br/prd/cargaverificada?dat_inicio=2023-04-01&dat_fim=2023-06-30&cod_areacarga=N
+2026-05-12 14:25:12,607 - INFO - Status code da API: 200
+2026-05-12 14:25:12,628 - INFO - Registros retornados pela API: 4368
+2026-05-12 14:25:12,640 - INFO - Dados convertidos para DataFrame tratado.
+2026-05-12 14:25:12,641 - INFO - Buscando N: 2023-07-01 até 2023-09-30
+2026-05-12 14:25:12,642 - INFO - Iniciando chamada da API: cod_areacarga=N, dat_inicio=2023-07-01, dat_fim=2023-09-30
+2026-05-12 14:25:14,827 - INFO - URL chamada: https://apicarga.ons.org.br/prd/cargaverificada?dat_inicio=2023-07-01&dat_fim=2023-09-30&cod_areacarga=N
+2026-05-12 14:25:14,827 - INFO - Status code da API: 200
+2026-05-12 14:25:14,849 - INFO - Registros retornados pela API: 4416
+2026-05-12 14:25:14,860 - INFO - Dados convertidos para DataFrame tratado.
+2026-05-12 14:25:14,862 - INFO - Buscando N: 2023-10-01 até 2023-12-31
+2026-05-12 14:25:14,862 - INFO - Iniciando chamada da API: cod_areacarga=N, dat_inicio=2023-10-01, dat_fim=2023-12-31
+2026-05-12 14:25:17,002 - INFO - URL chamada: https://apicarga.ons.org.br/prd/cargaverificada?dat_inicio=2023-10-01&dat_fim=2023-12-31&cod_areacarga=N
+2026-05-12 14:25:17,002 - INFO - Status code da API: 200
+2026-05-12 14:25:17,024 - INFO - Registros retornados pela API: 4416
+2026-05-12 14:25:17,035 - INFO - Dados convertidos para DataFrame tratado.
+2026-05-12 14:25:17,047 - INFO - Total de registros obtidos: 210240
+2026-05-12 14:25:18,845 - INFO - Dados classificados por ano e estação.
+2026-05-12 14:25:18,884 - INFO - Média por ano, estação e subsistema calculada.
+2026-05-12 14:25:18,892 - INFO - Tabela comparativa criada.
+2026-05-12 14:25:18,899 - INFO - Crescimento anual calculado.
+2026-05-12 14:25:18,900 - INFO - Maior e menor consumo médio identificados.
+2026-05-12 14:25:18,923 - INFO - Resumo por ano e estação criado.
+2026-05-12 14:26:59,584 - INFO - Arquivo Excel gerado: output\analise_carga_verificada.xlsx
+2026-05-12 14:27:01,533 - INFO - Gráfico comparativo gerado: output\grafico_comparativo_SECO.png
+2026-05-12 14:27:02,060 - INFO - Gráfico comparativo gerado: output\grafico_comparativo_S.png
+2026-05-12 14:27:02,582 - INFO - Gráfico comparativo gerado: output\grafico_comparativo_NE.png
+2026-05-12 14:27:03,114 - INFO - Gráfico comparativo gerado: output\grafico_comparativo_N.png
+2026-05-12 14:27:04,276 - INFO - Gráfico de delta anual gerado: output\grafico_delta_anual.png
+2026-05-12 14:27:04,277 - INFO - Todos os gráficos foram gerados.
+2026-05-12 14:27:04,277 - INFO - Análise finalizada com sucesso.
